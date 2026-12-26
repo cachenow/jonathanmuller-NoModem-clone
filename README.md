@@ -1,3 +1,5 @@
+> 镜像自 [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)，原仓库更新由 GitHub Actions 自动同步。
+
 <div align="center">
 
 # NoModem: LTE on a $5 ESP32-S3
